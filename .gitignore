@@ -1,0 +1,13 @@
+# fichiers système Windows
+Thumbs.db
+.DS_Store
+
+# fichiers éditeur
+.vscode/
+.idea/
+
+# logs
+*.log
+
+node_modules/
+.env
